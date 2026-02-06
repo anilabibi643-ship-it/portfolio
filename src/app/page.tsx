@@ -9,8 +9,8 @@ export default function HomePage() {
           src="/profile.jpg"   // public folder wali image ka path
           alt="Profile Picture"
           className="rounded-full shadow-lg"
-          width={300}
-          height={300}
+          width={200}
+          height={200}
         />
       </div>
 
